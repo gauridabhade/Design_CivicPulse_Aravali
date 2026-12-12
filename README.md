@@ -1,5 +1,4 @@
 # Design_CivicPulse_Aravali
-# CivicPulse – Aravali
 
 ## Project Overview
 CivicPulse is a data foundation and service analytics project developed for Aravali Estates Facility Services Private Limited.
